@@ -1,0 +1,56 @@
+.bgContainer {
+    width: 100%;
+    height: 500px;
+    background-image: url('image51.png');
+    /* path to your image */
+    background-size: cover;
+    /* scales image to cover entire div */
+    background-position: center;
+    /* centers the image */
+    background-repeat: no-repeat;
+    /* prevents tiling */
+}
+.abt-div2
+{
+    padding-top:40px;
+    padding-left:40px;
+}
+.contact-tit1
+{
+    padding-bottom: 40px;
+}
+.exampleInputFullname
+{
+    font-size: 20px;
+}
+.exampleInputContactNumber
+{
+      font-size: 20px;
+}
+.exampleInputEmail1
+{
+     font-size: 20px;
+}
+.exampleInputPassword1
+{
+    font-size: 20px;
+
+}
+.cust-submit
+{
+    background-color: lightgray;
+    border:none;
+}
+.abt-div
+{
+    padding-top: 150px;
+    padding-left:40px;
+}
+.abt-div p
+{
+font-size: 20px;
+}
+.d1
+{
+    padding-top:40px;
+}
